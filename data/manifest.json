@@ -1,18 +1,18 @@
 {
   "app": "cotton-field-log",
-  "generated_at": "2026-12-11T12:06:15.250Z",
+  "generated_at": "2026-12-12T04:10:43.859Z",
   "counts": {
     "plants": 12,
     "measurements": 483,
     "doses": 6,
     "day_log": 10,
-    "weather_daily": 73,
+    "weather_daily": 110,
     "audit_log": 1395,
     "amendments": 4,
     "files": 1
   },
   "backups": 62,
-  "pruned": 0,
+  "pruned": 1,
   "analysis": {
     "total": 1,
     "latest": {

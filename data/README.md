@@ -7,7 +7,7 @@ here will be overwritten on the next run — record data in the app instead.
 This folder is the permanent record. The app is where the work happens; git is where
 it survives.
 
-Last snapshot: **2026-12-11T12:06:15.250Z**
+Last snapshot: **2026-12-12T04:10:43.859Z**
 
 | File | Rows | What it is |
 |---|---|---|
@@ -15,7 +15,7 @@ Last snapshot: **2026-12-11T12:06:15.250Z**
 | `measurements.csv` | 483 | One row per plant per day. Blank means not measured, which is not the same as zero |
 | `doses.csv` | 6 | One row per plant per Microcystis exposure: strength, volume, stock mL |
 | `day_log.csv` | 10 | One row per day: the time measurements were taken, plus the day note |
-| `weather_daily.csv` | 73 | Daily conditions at the plot from Open-Meteo, including DD60 heat units |
+| `weather_daily.csv` | 110 | Daily conditions at the plot from Open-Meteo, including DD60 heat units |
 | `amendments.csv` | 4 | Reason-for-change record: every value edited or removed after it was first saved, with initials and why |
 | `audit_log.csv` | 1395 | Every change ever made: who, what, when. Written by a database trigger, so it cannot be skipped from the app |
 | `snapshot-latest.json` | — | Everything above in one file. This is what a restore reads |
