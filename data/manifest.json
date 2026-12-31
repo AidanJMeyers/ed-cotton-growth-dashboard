@@ -1,6 +1,6 @@
 {
   "app": "cotton-field-log",
-  "generated_at": "2026-12-30T19:15:04.061Z",
+  "generated_at": "2026-12-31T03:44:07.027Z",
   "counts": {
     "plants": 12,
     "measurements": 483,
@@ -11,7 +11,7 @@
     "amendments": 4,
     "files": 1
   },
-  "backups": 62,
+  "backups": 63,
   "pruned": 0,
   "analysis": {
     "total": 1,
