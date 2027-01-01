@@ -7,7 +7,7 @@ here will be overwritten on the next run — record data in the app instead.
 This folder is the permanent record. The app is where the work happens; git is where
 it survives.
 
-Last snapshot: **2026-12-31T18:44:35.545Z**
+Last snapshot: **2027-01-01T03:50:32.457Z**
 
 | File | Rows | What it is |
 |---|---|---|
